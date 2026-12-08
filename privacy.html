@@ -36,8 +36,10 @@ governed by Apple's own privacy terms.</p>
 
 <h2>openGym (optional, off by default)</h2>
 <p>If you switch on "Send breaks to openGym" and enter the address and an API token of your own openGym
-server, Limber sends each break (date, minutes, a one-line note) to that address and nowhere else. The token
-is kept in the iPhone's Keychain. Without that switch the app makes no network connections.</p>
+server, Limber sends each break (date, minutes, a one-line note and an identifier of the break, so that it
+is not stored twice) to that address and nowhere else, and reads your profile there to add the break to it.
+The token is kept in the iPhone's Keychain and removed when you take it out in the settings or install the
+app anew. Without that switch the app makes no network connections.</p>
 
 <h2>Widgets</h2>
 <p>The widgets show what the app has put aside for them on your iPhone (the stretch of the day, minutes
